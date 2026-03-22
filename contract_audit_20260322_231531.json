@@ -1,0 +1,50 @@
+{
+  "contract_path": "/home/admin/.openclaw/workspace/skills/contract-auditor/test_contract.docx",
+  "contract_text": "测试合同\n本文件用于测试合同审核助手Skill。\n合同双方\n甲方：测试公司\n乙方：Atlas\n合同条款\n1. 合同金额：10万元\n2. 合同期限：1年\n3. 双方权利义务：\n   - 甲方提供资金支持\n   - 乙方提供技术服务\n4. 违约责任：双方各自承担相应责任\n5. 本合同自双方签字之日起生效\n签字\n甲方（签字）：____________\n乙方（签字）：____________\n日期：2026年3月22日",
+  "word_count": 17,
+  "risk_analysis": {
+    "high_risk": [],
+    "medium_risk": [],
+    "low_risk": [
+      {
+        "keyword": "无高风险条款",
+        "severity": "low",
+        "suggestion": "合同基本规范，建议咨询专业律师"
+      }
+    ]
+  },
+  "compliance_check": {
+    "is_legal": true,
+    "compliance_issues": [],
+    "compliance_score": 100,
+    "failed_checks": 0
+  },
+  "clause_analysis": {
+    "contract_type": "一般合同",
+    "key_parties": [
+      "甲方",
+      "乙方"
+    ],
+    "contract_value": "22",
+    "expiration_date": "2026年3月22日"
+  },
+  "suggestions": {
+    "high_risk_fixes": [],
+    "medium_risk_fixes": [],
+    "general_improvements": [
+      {
+        "issue": "条款明确性",
+        "problem": "部分条款描述不够清晰",
+        "suggestion": "建议使用更明确的措辞，避免歧义",
+        "priority": "medium"
+      },
+      {
+        "issue": "权利义务平衡",
+        "problem": "建议确保双方权利义务相对平衡",
+        "suggestion": "检查是否有单方面权利过大的条款",
+        "priority": "high"
+      }
+    ]
+  },
+  "audit_date": "2026-03-22 23:15:31"
+}

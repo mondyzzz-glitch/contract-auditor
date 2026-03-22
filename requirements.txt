@@ -1,0 +1,6 @@
+pandas
+openpyxl
+requests
+textblob
+schedule
+python-docx

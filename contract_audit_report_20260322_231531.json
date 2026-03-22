@@ -1,0 +1,33 @@
+{
+  "contract_title": "test_contract",
+  "contract_type": "一般合同",
+  "parties": [
+    "甲方",
+    "乙方"
+  ],
+  "contract_value": "22",
+  "expiration_date": "2026年3月22日",
+  "compliance_score": 100,
+  "is_legal": true,
+  "risk_level": "low",
+  "high_risk_count": 0,
+  "medium_risk_count": 0,
+  "suggestions": {
+    "high_risk_fixes": [],
+    "medium_risk_fixes": [],
+    "general_improvements": [
+      {
+        "issue": "条款明确性",
+        "problem": "部分条款描述不够清晰",
+        "suggestion": "建议使用更明确的措辞，避免歧义",
+        "priority": "medium"
+      },
+      {
+        "issue": "权利义务平衡",
+        "problem": "建议确保双方权利义务相对平衡",
+        "suggestion": "检查是否有单方面权利过大的条款",
+        "priority": "high"
+      }
+    ]
+  }
+}
